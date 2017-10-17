@@ -7,6 +7,6 @@ The List of features is as below.
 | Features                         |
 | -------------------------------- |
 | [Link Generation and sending](#) |
-| [Customer's call initiation](#)  |
+| [Customer's call initiation](https://github.com/TwishaP/vCalling-Feature-Document/wiki/Call-Initiation)  |
 
 ### On Going Call
